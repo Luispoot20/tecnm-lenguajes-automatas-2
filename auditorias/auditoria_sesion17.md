@@ -164,7 +164,13 @@ TODO EN VERDE. Documenta tu auditoria en auditorias/auditoria_sesion17.md
 * [ ] La complejidad teórica coincide con la implementada.
 
 ### Reporte Crítico
-*¿Qué caso borde o problema omitió la IA y cómo lo solucionaste?*
+Al revisar la solución generada por IA me fijé en que no bastaba con contar cuántas rutas tienen return; también era necesario establecer qué diagnóstico debía prevalecer cuando se presentan dos problemas al mismo tiempo.
+
+Por ejemplo, una función declarada como int puede tener una expresión de retorno double y, además, dejar una ruta sin retorno. En ese caso se debe reportar primero la incompatibilidad de tipos, que corresponde al código 1, en lugar de devolver el código 2 por las rutas incompletas.
+
+Para asegurar ese orden, las dos implementaciones validan primero los tipos y solamente después comparan rutas_totales con rutas_con_return. También se revisan los punteros nulos y los conteos inválidos antes de realizar las demás comprobaciones.
+
+Los seis casos del harness permiten comprobar los diagnósticos principales. No prueban todas las combinaciones posibles, por ejemplo, todos los tipos desconocidos o los conteos negativos; por eso no afirmo que esos escenarios hayan sido cubiertos por la salida oficial.
 > 
 
 ---
