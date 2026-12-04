@@ -133,7 +133,18 @@ int compilar(const char* ruta, const char* modo) {
         ast_liberar(programa);
 
         return errores > 0 ? 1 : 0;
-    }else if (strcmp(modo, "--run") == 0) {
+    } else if (strcmp(modo, "--tac") == 0) {
+        int errores = semantica_analizar(programa, ruta);
+
+        if (errores > 0) {
+            ast_liberar(programa);
+            return 1;
+        }
+
+        int resultado = tac_generar(programa);
+        ast_liberar(programa);
+        return resultado;
+    } else if (strcmp(modo, "--run") == 0) {
     int errores = semantica_analizar(programa, ruta);
 
     if (errores > 0) {

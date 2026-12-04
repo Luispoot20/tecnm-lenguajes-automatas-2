@@ -88,6 +88,9 @@ int semantica_analizar(
     const char* ruta
 );
 
+/* Generador de codigo de tres direcciones. */
+int tac_generar(const AST* programa);
+
 /* Interprete del lenguaje. */
 int interprete_ejecutar(
     const AST* programa,
