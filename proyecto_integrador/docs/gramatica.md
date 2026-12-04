@@ -4,7 +4,7 @@
 
 Este documento es el **contrato** del lenguaje que debe compilar tu equipo. Si tu
 compilador y este documento no coinciden, el documento manda: los programas de
-prueba (`proyecto_integrador/tests/`) están escritos contra esta especificación.
+prueba (`proyecto_integrador/test/`) están escritos contra esta especificación.
 
 ---
 

@@ -46,7 +46,7 @@ Pueden rotar en cada hito. Lo importante es que **todos programen** y que el
 | Léxico y sintaxis | `lexer.c`, `parser.c`, AST |
 | Semántica | tabla de símbolos, ámbitos, diagnósticos |
 | TAC y optimización | `tac.c`, plegado, código muerto |
-| Backend y pruebas | `codegen.c`, `as`/`gcc`, `tests/` |
+| Backend y pruebas | `codegen.c`, `as`/`gcc`, `test/` |
 
 ### 2.3 Lo que ya está hecho y lo que es tuyo
 
@@ -55,7 +55,7 @@ Pueden rotar en cada hito. Lo importante es que **todos programen** y que el
 | `Makefile` | lexer, parser y AST |
 | `main.c` (interfaz de línea de comandos) | análisis semántico |
 | `compilador.h` y un `compilar()` vacío | TAC y optimizaciones |
-| `tests/` con las pruebas del curso | backend x86-64 y enlace |
+| `test/` con las pruebas del curso | backend x86-64 y enlace |
 
 ---
 
@@ -159,7 +159,7 @@ el reparto de trabajo y la bitácora de IA, y pide la demo.
 | Criterio | Puntos | Evidencia en el repo |
 | :--- | :---: | :--- |
 | **Funciona** | 3.0 | `make test-hitoN` en verde + demo con el comando exacto |
-| **Pruebas** | 1.5 | todas las pruebas de `tests/` + las tuyas en `tests/propias/` |
+| **Pruebas** | 1.5 | todas las pruebas de `test/` + las tuyas en `test/propias/` |
 | **Claridad y demo** | 1.5 | `README`, código modular, sin warnings, cualquier integrante explica |
 | **Auditoría e IA** | 1.5 | `docs/entrega_hitoN.md` con la tabla C-R-E-O |
 
@@ -186,7 +186,7 @@ Si además faltó el avance de la sesión 15: `7.0 × 0.9 = 6.3`.
 | Sin bitácora de IA | −1.5 |
 | Avance faltante | −10% del hito siguiente |
 | Entrega tardía | −10% por día, hasta 3 días; después 0 |
-| `tests/` modificado | 0 en "Pruebas" |
+| `test/` modificado | 0 en "Pruebas" |
 | Código copiado de otro equipo | 0 en el proyecto |
 
 ### 6.5 Reparto individual
@@ -204,7 +204,7 @@ con evidencia.
 2. **Parser descendente recursivo escrito a mano.** Nada de `flex`, `bison`,
    `yacc` ni `ANTLR`.
 3. **Solo `libc`.** Sin bibliotecas de terceros.
-4. **`tests/` no se toca.** Las pruebas doradas son el contrato.
+4. **`test/` no se toca.** Las pruebas doradas son el contrato.
 5. **La gramática base no se cambia.** Las extensiones se autorizan antes.
 6. **IA con contrato C-R-E-O y auditoría.** Sin bitácora, se pierden 1.5 puntos.
 7. **Un repo por equipo**, todo dentro de `proyecto_integrador/`.
@@ -220,7 +220,7 @@ con evidencia.
 5. El reparto de trabajo está actualizado.
 6. La bitácora C-R-E-O está en `docs/entrega_hitoN.md`.
 7. `docs/avances.md` tiene el último avance con su commit.
-8. No modificaste `tests/`.
+8. No modificaste `test/`.
 9. La demo está ensayada (3 o 5 minutos según el hito).
 10. Cualquier integrante puede explicar cualquier archivo.
 
@@ -239,7 +239,7 @@ En el Hito 4, `--run` debe usar el binario generado.
 Que `make test-hitoN` termina en verde **y** que en la demo ejecutas el comando y se
 ve el resultado. No alcanza con decir que funciona.
 
-**¿Puedo cambiar los programas de `tests/`?**
+**¿Puedo cambiar los programas de `test/`?**
 No. Si un programa está mal, avísale al docente y se corrige en el repo del curso
 para todos.
 
@@ -257,6 +257,6 @@ la nota individual puede ajustarse.
 
 - Reglas completas: [`PROYECTO.md`](../../PROYECTO.md)
 - Lenguaje, AST, diagnósticos y TAC: [`gramatica.md`](gramatica.md)
-- Pruebas doradas: [`../tests/`](../tests/)
+- Pruebas doradas: [`../test/`](../test/)
 - Plantilla de entrega: [`../../plantillas/entrega_hito.md`](../../plantillas/entrega_hito.md)
 - Avances: [`avances.md`](avances.md)

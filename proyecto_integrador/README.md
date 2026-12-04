@@ -42,7 +42,7 @@ proyecto_integrador/
 │   ├── main.c
 │   ├── parser.c
 │   └── semantica.c
-├── tests/
+├── test/
 ├── docs/
 │   ├── avances.md
 │   ├── entrega_hito1.md
@@ -73,7 +73,7 @@ make test-hito1
 ### 1. Mostrar tokens
 
 ```bash
-./lenguajito tests/hito1/01_expresion.lj --tokens
+./lenguajito test/hito1/01_expresion.lj --tokens
 ```
 
 Muestra los elementos reconocidos por el analizador léxico, incluyendo palabras reservadas, identificadores, números y operadores.
@@ -81,7 +81,7 @@ Muestra los elementos reconocidos por el analizador léxico, incluyendo palabras
 ### 2. Mostrar el AST
 
 ```bash
-./lenguajito tests/hito1/01_expresion.lj --ast
+./lenguajito test/hito1/01_expresion.lj --ast
 ```
 
 Construye y muestra el árbol de sintaxis abstracta del programa.
@@ -89,7 +89,7 @@ Construye y muestra el árbol de sintaxis abstracta del programa.
 ### 3. Comprobar el programa
 
 ```bash
-./lenguajito tests/hito1/01_expresion.lj --check
+./lenguajito test/hito1/01_expresion.lj --check
 ```
 
 Realiza la comprobación sintáctica y el análisis semántico básico para detectar variables no declaradas.
