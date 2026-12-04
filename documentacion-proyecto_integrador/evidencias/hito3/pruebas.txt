@@ -1,0 +1,9 @@
+python3 tests/run.py --hito1
+
+Hito 1: 4/4 pruebas superadas
+python3 tests/run.py --hito2
+
+Hito 2: 14/14 pruebas superadas
+python3 tests/run.py --hito3
+
+Hito 3: 15/15 pruebas superadas
