@@ -12,19 +12,19 @@ $(BIN): $(SRC) $(HDR)
 	$(CC) $(CFLAGS) -o $@ $(SRC)
 
 test: $(BIN)
-	python3 tests/run.py
+	python3 test/run.py
 
 test-hito1: $(BIN)
-	python3 tests/run.py --hito1
+	python3 test/run.py --hito1
 
 test-hito2: $(BIN)
-	python3 tests/run.py --hito2
+	python3 test/run.py --hito2
 
 test-hito3: $(BIN)
-	python3 tests/run.py --hito3
+	python3 test/run.py --hito3
 
 test-hito4: $(BIN)
-	python3 tests/run.py --hito4
+	python3 test/run.py --hito4
 
 clean:
 	rm -f $(BIN)

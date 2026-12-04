@@ -64,7 +64,7 @@ También se comprobó el modo:
 Se realizó una prueba adicional de sombreado de variables, comprobando que las variables de ámbitos diferentes se representan con identificadores internos distintos.
 
 También se realizó una comprobación adicional sobre los temporales generados
-por los programas de `tests/validos` y `tests/tac`. Se verificó que:
+por los programas de `test/validos` y `test/tac`. Se verificó que:
 
 - Cada temporal tenga una definición única.
 - Ningún temporal definido quede sin utilizar.
