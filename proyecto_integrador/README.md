@@ -2,7 +2,7 @@
 
 **Compilador desarrollado en C para la materia de Lenguajes y Autómatas II.**
 
-[Repositorio en GitHub](https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2)
+[Repositorio en GitHub](https://github.com/Luispoot20/tecnm-lenguajes-automatas-2)
 
 Lenguajito es un compilador que permite analizar programas escritos con un lenguaje de programación propio. El proyecto contempla diferentes etapas del proceso de compilación, desde el reconocimiento de tokens y el análisis sintáctico hasta la revisión semántica y la generación de código intermedio.
 
@@ -260,12 +260,12 @@ La carpeta `tests/` corresponde a las pruebas proporcionadas para el proyecto y 
 
 Para conocer más detalles del desarrollo se pueden consultar los siguientes archivos:
 
-- [Guía del proyecto](https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/guia-proyecto.md)
-- [Gramática de Lenguajito](https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/gramatica.md)
-- [Registro de avances](https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/avances.md)
-- [Entrega del Hito 1](https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/entrega_hito1.md)
-- [Entrega del Hito 2](https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/entrega_hito2.md)
-- [Entrega del Hito 3](https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/entrega_hito3.md)
+- [Guía del proyecto](https://github.com/Luispoot20/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/guia-proyecto.md)
+- [Gramática de Lenguajito](https://github.com/Luispoot20/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/gramatica.md)
+- [Registro de avances](https://github.com/Luispoot20/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/avances.md)
+- [Entrega del Hito 1](https://github.com/Luispoot20/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/entrega_hito1.md)
+- [Entrega del Hito 2](https://github.com/Luispoot20/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/entrega_hito2.md)
+- [Entrega del Hito 3](https://github.com/Luispoot20/tecnm-lenguajes-automatas-2/blob/main/proyecto_integrador/documentos/entrega_hito3.md)
 
 También se incluyen las carpetas `documentos/` y `evidencias/`, donde se conserva material de apoyo y los registros de las pruebas realizadas.
 
@@ -280,4 +280,4 @@ Los resultados de los tres primeros hitos muestran que las funcionalidades imple
 ---
 
 **Proyecto Integrador · Lenguajes y Autómatas II**  
-**Repositorio:** https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2
+**Repositorio:** https://github.com/Luispoot20/tecnm-lenguajes-automatas-2
