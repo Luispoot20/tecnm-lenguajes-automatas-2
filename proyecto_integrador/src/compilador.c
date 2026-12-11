@@ -1,3 +1,4 @@
+
 /* compilador.c - punto de entrada del compilador de Lenguajito. */
 
 #include <stdio.h>
@@ -143,7 +144,21 @@ int compilar(const char* ruta, const char* modo) {
         int resultado = tac_generar(programa);
         ast_liberar(programa);
         return resultado;
-    } else if (strcmp(modo, "--run") == 0) {
+    } 
+else if (strcmp(modo, "--asm") == 0) {
+            int errores = semantica_analizar(programa, ruta);
+
+            if (errores > 0) {
+                ast_liberar(programa);
+                return 1;
+            }
+
+            int resultado = codegen_generar(programa);
+            ast_liberar(programa);
+            return resultado;
+}
+
+else if (strcmp(modo, "--run") == 0) {
     int errores = semantica_analizar(programa, ruta);
 
     if (errores > 0) {
