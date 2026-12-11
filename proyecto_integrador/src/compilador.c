@@ -1,4 +1,3 @@
-
 /* compilador.c - punto de entrada del compilador de Lenguajito. */
 
 #include <stdio.h>
