@@ -1,4 +1,3 @@
-
 /* compilador.h - interfaz del compilador de Lenguajito. */
 
 #ifndef COMPILADOR_H
