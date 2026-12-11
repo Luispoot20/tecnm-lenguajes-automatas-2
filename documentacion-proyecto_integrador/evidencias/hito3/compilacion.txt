@@ -1,2 +1,0 @@
-rm -f lenguajito
-cc -std=c11 -Wall -Wextra -Werror -O2 -o lenguajito src/ast.c src/compilador.c src/interprete.c src/lexer.c src/main.c src/parser.c src/semantica.c src/tac.c
