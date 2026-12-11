@@ -1,3 +1,0 @@
-python3 tests/run.py --hito2
-
-Hito 2: 14/14 pruebas superadas
