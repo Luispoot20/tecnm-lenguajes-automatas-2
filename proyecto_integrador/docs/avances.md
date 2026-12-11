@@ -2,9 +2,9 @@
 
 **Equipo:** Emiliano Xooc Hau, Luis Enrique Noh Poot y Jose Alfredo Nahuat Canul.
 
-**Repositorio:** https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2
+**Repositorio:** https://github.com/Luispoot20/tecnm-lenguajes-automatas-2
 
-**Tag actual:** `v0.3-hito3`
+**Tag actual:** `v1.0-final`
 
 ---
 
@@ -105,7 +105,6 @@ También se comprobaron los modos:
 
 **Estado:** Hito 1 compilado y probado correctamente.
 
-
 ---
 
 ## Avance actual · Hito 2
@@ -190,3 +189,68 @@ Hito 2: 14/14 pruebas superadas
 - `docs/entrega_hito3.md`
 
 ---
+
+## Avance actual · Hito 4
+
+1. **Qué compila hoy (comando exacto):**
+
+   ```bash
+   make clean
+   make
+   make test-hito4
+   ```
+
+   **Resultado:** La compilación terminó correctamente y se superaron las 16 pruebas automatizadas del Hito 4.
+
+2. **Qué se implementó:**
+   - Creación del archivo `src/codegen.c`.
+   - Generación de ensamblador x86-64 con sintaxis AT&T.
+   - Generación de instrucciones para números enteros.
+   - Operaciones aritméticas de suma, resta, multiplicación y división.
+   - Manejo de números negativos.
+   - Generación de instrucciones para `print()`.
+   - Recorrido de los nodos de programa y bloques.
+   - Integración del modo `--asm` en `src/compilador.c`.
+   - Declaración de `codegen_generar()` en `src/compilador.h`.
+
+3. **Pruebas realizadas:**
+
+   - Compilación del proyecto: correcta.
+   - Hito 4: 16/16 pruebas superadas.
+   - Pruebas generales: 20/20 pruebas superadas.
+   - Generación del archivo `suma.s`: correcta.
+   - Compilación del ensamblador mediante GCC: correcta.
+   - Ejecución del programa generado: resultado `7`.
+
+   Comandos utilizados:
+
+   ```bash
+   ./lenguajito tests/validos/01_suma.lj --asm > suma.s
+   gcc -no-pie suma.s -o suma
+   ./suma
+   ```
+
+   **Resultado obtenido:**
+
+   ```text
+   7
+   ```
+
+4. **Qué sigue:**
+   - Integrar la generación, ensamblado y ejecución del ELF dentro del modo `--run`.
+   - Ampliar el generador para soportar variables.
+   - Implementar la generación de código para condiciones y ciclos.
+   - Probar los nueve programas válidos mediante el código generado.
+   - Completar la documentación y preparar la demostración final.
+
+5. **Commit:** `1432a47` — `Implementa generador de ensamblador x86-64`.
+
+**Tag de entrega:** `v1.0-final`.
+
+**Evidencias:**
+- `evidencias/hito4/compilacion.txt`
+- `evidencias/hito4/pruebas.txt`
+- `evidencias/hito4/generacion_ensamblador.txt`
+- `evidencias/hito4/ejecucion.txt`
+
+**Estado:** El generador básico de ensamblador está implementado y publicado en GitHub. Las pruebas realizadas fueron satisfactorias. Sin embargo, todavía falta integrar la ejecución ELF dentro de `--run` y ampliar el soporte para las demás estructuras del lenguaje.
