@@ -178,3 +178,4 @@ void ast_liberar(AST* nodo) {
     free(nodo->valor);
     free(nodo);
 }
+
