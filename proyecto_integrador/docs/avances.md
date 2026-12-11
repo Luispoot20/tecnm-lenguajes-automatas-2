@@ -4,7 +4,7 @@
 
 **Repositorio:** https://github.com/Emilianorgb/tecnm-lenguajes-automatas-2
 
-**Tag actual:** `v0.2-hito2`
+**Tag actual:** `v0.3-hito3`
 
 ---
 
@@ -180,9 +180,9 @@ Hito 2: 14/14 pruebas superadas
    - Revisar si existen otras optimizaciones requeridas en la especificación.
    - Continuar con la generación de código ensamblador x86-64.
 
-5. **Commit:** Pendiente.
+5. **Commit:** `0e16c55` — `feat: completar integracion del Hito 3 de Lenguajito`.
 
-**Tag de entrega:** Pendiente de creación.
+**Tag de entrega:** `v0.3-hito3`.
 
 **Evidencias:**
 - `evidencias/hito3/compilacion.txt`
